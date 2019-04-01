@@ -1,0 +1,26 @@
+// Example _devmode.txt for Thunderbeam
+
+// WARNING: Using these will break your save files. Back them up first!
+// Disable dev_mode for proper testing
+
+
+// Disables the main menu. 0 or 1
+dev_mode:1
+
+// Enable quick loading of episodes. 0 or 1
+quick_load:0
+
+// Episode .nut file to force load. 1 - 10 (0 to disable)
+// Or type in an external script name (test.nut)
+episode:1
+
+// Enable trigger view at start. 0 or 1
+show_triggers:0
+
+
+
+// Enables loading scripts from external paths
+external_scripts_enabled:1
+
+// External script path - Leave off trailing "/"
+external_scripts_path:scripts
