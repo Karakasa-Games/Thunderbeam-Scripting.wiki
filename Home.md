@@ -59,8 +59,8 @@ Ask questions in the Discord channel. Follow @[karakasagames][tweet] on Twitter 
 [tb]: http://www.thunderbeamgame.com
 [cocos]: https://github.com/cocos2d/cocos2d-iphone-classic
 [Karakasa]: http://karakasagames.com
-[devmode]: https://github.com/gonzoeel/Thunderbeam/wiki/_devmode.txt
-[example]: https://github.com/gonzoeel/Thunderbeam/wiki/example70.nut
+[devmode]: https://github.com/Karakasa-Games/Thunderbeam-Scripting/wiki/_devmode.txt
+[example]: https://github.com/Karakasa-Games/Thunderbeam-Scripting/wiki/example70.nut
 [sqhome]: http://www.squirrel-lang.org
 [sqref]: http://www.squirrel-lang.org/doc/squirrel3.html
 [sqman]: http://www.squirrel-lang.org/squirreldoc
