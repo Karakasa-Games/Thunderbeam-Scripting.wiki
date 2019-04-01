@@ -1,6 +1,6 @@
 # Modding Thunderbeam
 
-![Thunderbeam Icon](https://github.com/gonzoeel/Thunderbeam/wiki/_images/tb-icon.png)
+![Thunderbeam Icon](https://github.com/Karakasa-Games/Thunderbeam-Scripting/wiki/_images/tb-icon.png)
 
 ## Welcome Cadet
 
