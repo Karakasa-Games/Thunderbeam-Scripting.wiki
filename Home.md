@@ -53,7 +53,7 @@ All the Thunderbeam functions are [[here|API Reference]].
 
 ## Need Help?
 
-Ask questions in the Discord channel. Follow @[karakasagames][tweet] on Twitter for Thunderbeam updates and announcements. Need to privately reach out? Email [info@karakasagames.com][email].
+We'll set up a Discord server shortly. Follow @[karakasagames][tweet] on Twitter for Thunderbeam updates and announcements. Need to privately reach out? Email [info@karakasagames.com][email].
 
 
 [tb]: http://www.thunderbeamgame.com
